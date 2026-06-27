@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+.env.local
+
+# Storage (uploaded files)
+storage/uploads/
+storage/thumbnails/
+storage/processed/
+
+# Docker volumes
+*.vhdx
+
+# OS
+.DS_Store
+Thumbs.db
